@@ -1,0 +1,14 @@
+[
+  {
+    "state": "Karnataka",
+    "cities": ["Bengaluru", "Mysuru", "Mangalore"]
+  },
+  {
+    "state": "Maharashtra",
+    "cities": ["Mumbai", "Pune", "Nagpur"]
+  },
+  {
+    "state": "Tamil Nadu",
+    "cities": ["Chennai", "Coimbatore", "Madurai"]
+  }
+]
